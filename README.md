@@ -4,6 +4,16 @@ A modern, offline-first **Phishing URL Detection System** built with Python, Str
 
 ---
 
+## 🌐 Live Web Demo (Limited Edition)
+
+Try the browser-based preview hosted directly on GitHub Pages:
+
+- **Live Demo URL:** https://harmeetsinha2006.github.io/phishing-url-detector/
+
+> **Note on Limited Demo Scope:** The GitHub Pages demo (`docs/index.html`) runs **10 core client-side heuristic checks** and caps custom URL scans at **10 per browser session** (sample presets are unlimited). To use the full 28-feature extractor, Scikit-learn Random Forest ML classifier, confusion matrix evaluation, and local scan history dashboard, run the Python/Streamlit app locally.
+
+---
+
 ## 🎯 Project Overview
 
 Phishing attacks remain one of the most common initial access vectors in cybersecurity. Attackers craft deceptive website links—using IP hosts, lookalike subdomains, Punycode homographs, `@` redirects, or urgency keywords—to trick users into revealing credentials or downloading malware.
